@@ -22,12 +22,12 @@
 
 <!-- COMMITS:START -->
 <p align="center">
-<a href="https://github.com/amrit978/portfolio/commit/1c7a357e2e52301f5120a031e5e1a7c46ebb75c1"><img src="assets/generated/commit-01.svg" alt="recent commit 1" width="392"></a>
-<a href="https://github.com/amrit978/portfolio/commit/663fa3fbac50f8220cccfa90b8223e5f5051eb28"><img src="assets/generated/commit-02.svg" alt="recent commit 2" width="392"></a>
-<a href="https://github.com/amrit978/portfolio/commit/553d7f007aca8c3241818366d14acb44b53d6a6d"><img src="assets/generated/commit-03.svg" alt="recent commit 3" width="392"></a>
-<a href="https://github.com/amrit978/portfolio/commit/3821c16607d6a2f0fb8306b372f7458200f50e3d"><img src="assets/generated/commit-04.svg" alt="recent commit 4" width="392"></a>
-<a href="https://github.com/amrit978/portfolio/commit/19086febf88f3a0204aa81b5ea0cf0e43d1f0342"><img src="assets/generated/commit-05.svg" alt="recent commit 5" width="392"></a>
-<a href="https://github.com/amrit978/portfolio/commit/3b1d23c34014be46c035476f4154a809b199e200"><img src="assets/generated/commit-06.svg" alt="recent commit 6" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/8d2c8899cc1f68fa7ad6fd9deee546869232d011"><img src="assets/generated/commit-01.svg" alt="recent commit 1" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/6c2623437f2444a7ee3a4a47ccc92f18e60f628f"><img src="assets/generated/commit-02.svg" alt="recent commit 2" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/2eeda8da87d67a1ab85af9b54e55801a9ff59672"><img src="assets/generated/commit-03.svg" alt="recent commit 3" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/1c7a357e2e52301f5120a031e5e1a7c46ebb75c1"><img src="assets/generated/commit-04.svg" alt="recent commit 4" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/663fa3fbac50f8220cccfa90b8223e5f5051eb28"><img src="assets/generated/commit-05.svg" alt="recent commit 5" width="392"></a>
+<a href="https://github.com/amrit978/portfolio/commit/553d7f007aca8c3241818366d14acb44b53d6a6d"><img src="assets/generated/commit-06.svg" alt="recent commit 6" width="392"></a>
 </p>
 <!-- COMMITS:END -->
 
