@@ -13,8 +13,8 @@
 <a href="https://github.com/amrit978/WareHouse"><img src="assets/generated/project-02.svg" alt="WareHouse: no description yet" width="392"></a>
 <a href="https://github.com/amrit978/warehouse-api"><img src="assets/generated/project-03.svg" alt="warehouse-api: no description yet" width="392"></a>
 <a href="https://github.com/amrit978/warehouse-ui"><img src="assets/generated/project-04.svg" alt="warehouse-ui: no description yet" width="392"></a>
-<a href="https://github.com/amrit978/Wishfor"><img src="assets/generated/project-05.svg" alt="Wishfor: &quot;Wish For&quot; help others" width="392"></a>
-<a href="https://github.com/amrit978/pomodoro-timer"><img src="assets/generated/project-06.svg" alt="pomodoro-timer: A simple desktop Pomodoro timer built with C++ and Qt6 Widgets." width="392"></a>
+<a href="https://github.com/amrit978/pomodoro-timer"><img src="assets/generated/project-05.svg" alt="pomodoro-timer: A simple desktop Pomodoro timer built with C++ and Qt6 Widgets." width="392"></a>
+<a href="https://github.com/amrit978/Expense-Tracker"><img src="assets/generated/project-06.svg" alt="Expense-Tracker: no description yet" width="392"></a>
 </p>
 <!-- REPOS:END -->
 
