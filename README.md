@@ -22,12 +22,12 @@
 
 <!-- COMMITS:START -->
 <p align="center">
-<a href="https://github.com/amrit978/Draftloom/commit/2c1f6bb10633bd67c8b0d0fa1d38005f03a74028d1916e9a6f9ab59a476d0e31"><img src="assets/generated/commit-01.svg" alt="recent commit 1" width="392"></a>
-<a href="https://github.com/amrit978/Draftloom/commit/9cb89c3493c1ae6de98ad2fad5c2e486f1be1233ca6c208974b65f517c8a657d"><img src="assets/generated/commit-02.svg" alt="recent commit 2" width="392"></a>
-<a href="https://github.com/amrit978/Draftloom/commit/5c353fad3a81145e489af8fccdd88fe9d4d55bbfc8364b8bb2716c7bc1238dea"><img src="assets/generated/commit-03.svg" alt="recent commit 3" width="392"></a>
-<a href="https://github.com/amrit978/Draftloom/commit/caaf7240b0bacc595ad0aec4655d0636c02160ef166b1a9d4e7dfcfc4b35bbbf"><img src="assets/generated/commit-04.svg" alt="recent commit 4" width="392"></a>
-<a href="https://github.com/amrit978/Draftloom/commit/cc4bd38a0d77aee4e5680bba30f0d78fd0453beeaa66df7a15d961d7587317ff"><img src="assets/generated/commit-05.svg" alt="recent commit 5" width="392"></a>
-<a href="https://github.com/amrit978/Draftloom/commit/d987d6044ae61f13f862f855b764b74b0c21df1cf0070e8411c9f23d26911150"><img src="assets/generated/commit-06.svg" alt="recent commit 6" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/fa10f126f60e1bcbd2a3fc3f0558aa0a2954f7dd7731dc2e6c24861fafa3a36f"><img src="assets/generated/commit-01.svg" alt="recent commit 1" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/4ea5857b74701f6ff9d69245dde53a3b1242ff96e2fb39f9febe7e8f11e138b9"><img src="assets/generated/commit-02.svg" alt="recent commit 2" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/97f25d519571020a9582c1138bc998ec847852d8b58b1bf35770757f73a4959f"><img src="assets/generated/commit-03.svg" alt="recent commit 3" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/4c07f6d4261ad8c4656dfe59823c78f4725519ced4975adb623f51a2d387a55e"><img src="assets/generated/commit-04.svg" alt="recent commit 4" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/e90af21377331913b541c7e56de98bdcff9ae1f6227e861ac37365bc38eaea71"><img src="assets/generated/commit-05.svg" alt="recent commit 5" width="392"></a>
+<a href="https://github.com/amrit978/Draftloom/commit/0bbd67071a97ed89c5b19fcf04070723d00ca92b3b1b7fcf36a7dc1e65025b27"><img src="assets/generated/commit-06.svg" alt="recent commit 6" width="392"></a>
 </p>
 <!-- COMMITS:END -->
 
